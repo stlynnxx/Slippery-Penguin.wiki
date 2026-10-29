@@ -1,3 +1,5 @@
+This page was contributed by @Aaqibhafeezkhan (https://github.com/Aaqibhafeezkhan)
+
 # Installation
 
 Slippery Penguin is a Linux security-auditing tool that enumerates SUID binaries and checks selected binaries for strings, execution traces, GTFOBins matches, Linux capabilities, and configured flag strings. Run it only on systems you own or have explicit permission to assess.
