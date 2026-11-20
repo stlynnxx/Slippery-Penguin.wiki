@@ -1,3 +1,5 @@
+**Flags**
+-------
 | Argument | Short | Type | Description |
 |----------|-------|------|-------------|
 | `--output` | `-o` | `terminal`/`logs`/`both` | Output mode (default: terminal) |
