@@ -16,3 +16,30 @@
 | `--pdfreport` | `-pdf` | flag | Save results in PDF file |
 | `--csvreport` | `-cr` | flag | Save findings in CSV file |
 | `--filepathwalk` | `-fw` | `'x/y/z/'` | Run operations on given filepath |
+
+**Example Commands**
+----------
+**Check Current Version for Updates**:\
+```python slipperypenguin.py --check```
+
+**Update GTFOBins Data Only**:\
+```python slipperypenguin.py --update-gtfo```
+
+**Update to Current Version and GTFOBins data and Close**:\
+```python slipperypenguin.py --update close```
+
+**Update to Current Version and GTFOBins data and run Basic Scan, JSON logs only**:\
+```python slipperypenguin.py --update run --output logs```
+
+**Basic Scan, JSON logs and HTML Report Only**:\
+```python slipperypenguin.py --output logs -hr```
+
+**Basic Scan, JSON logs and PDF Report Only**:\
+```python slipperypenguin.py --output logs -pdf```
+
+**Basic Scan, JSON logs and CSV Report Only**:\
+```python slipperypenguin.py --output logs --csvreport```
+
+**Basic Scan, Outputs in Terminal Only**:\
+```python slipperypenguin.py --output terminal```
+
